@@ -58,3 +58,7 @@ Public language stays simple (flexible private / managed infrastructure). Do not
 Confident, minimal, intelligent, precise, modern, technically sophisticated, premium.
 
 AI = invisible infrastructure, not a gimmick.
+
+## FACCI workspace note
+
+Edits from FACCI must stay on the allowlisted paths (docs/, README, AGENTS, app/, components/, lib/, styles/). Never touch .env / secrets. Publish and deploy still require human approval.
